@@ -1,0 +1,27 @@
+# Executable files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build files
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
